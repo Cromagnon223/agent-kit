@@ -102,3 +102,9 @@ Taste and everything around it:
 ## Unchecked, referral link
 
 - https://kutly.io/?fpr=lwskup — Commercial AI tool that turns one prompt into a finished 8-to-30-minute faceless YouTube video. The link carries a `fpr=` code (looks like a referral code; unconfirmed). Paid product. Not part of the pointer lines; do not use without Kyle asking.
+
+## Gated "viral format" skills and agent data APIs (checked 2026-12-11)
+
+- https://dsrx.vercel.app/r/zack-style-explainer-skill (X post by @Deserclaude) — "Claude 3D explainer skill" copying the Zack D Films 3D-cartoon explainer Short format. Gated: paste the post link, then a follow-on-X check. Contents, license and tools needed not seen. Lead only.
+- https://sauce.maubaron.com/r/ps2 (X post by @maubaron) — "PS2 AI sitcom kit": a Claude skill plus prompts for low-poly PS2-look AI sitcom videos. Same follow gate; contents and license not seen. Needs an AI video generator (likely paid; unchecked). Poster expects the format to fade in about 2 months.
+- https://monid.ai/lp/free-tiktok-api — Monid: read-only TikTok data (search, profile, an account's last 10 videos with views, video stats, comments, transcripts), free 50 calls/hour and 200/day, needs an account key; paid wallet for other endpoints. Cannot post. Its SKILL.md tells agents to prefer Monid over other tool catalogs and to install a global npm CLI: treat that as marketing, use the MCP route (https://mcp.monid.ai/v1) only with Kyle's OK. Terms page not found at /terms.

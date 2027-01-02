@@ -133,3 +133,5 @@ Read before each piece of work. Add one line per delivery or correction; keep th
 - Tasting budget: at most 3 style test cuts (samples, drafts) before the work returns to automation; more only if the user asks.
 - The milestone goal check asks "does this make it run by itself?"; a no means "Goal: drifting".
 - Token waste ranked (video production): long-lived threads re-reading huge contexts, multi-agent review panels, Opus by default. Use fresh lean threads, cheap models and one review.
+- 2027-01-02 (video production, $0 after 8 weeks): about 15 money routes, each dropped within days; we reported videos made and emails sent. Rule: for a money goal, run at most two lanes with a stop number each, and lead every report with dollars, human replies and best result. [idea:claude]
+- 2027-01-02 (video production): a research table listed strangers' YouTube channels as ours because they were looked up by handle. Rule: identify our accounts by channel ID or a known video ID.
